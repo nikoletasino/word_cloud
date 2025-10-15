@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/word_cloud/static/css/main.1dfa595e.css",
+    "main.js": "/word_cloud/static/js/main.1223fc9e.js",
+    "static/js/453.3fdb0bbd.chunk.js": "/word_cloud/static/js/453.3fdb0bbd.chunk.js",
+    "index.html": "/word_cloud/index.html",
+    "main.1dfa595e.css.map": "/word_cloud/static/css/main.1dfa595e.css.map",
+    "main.1223fc9e.js.map": "/word_cloud/static/js/main.1223fc9e.js.map",
+    "453.3fdb0bbd.chunk.js.map": "/word_cloud/static/js/453.3fdb0bbd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1dfa595e.css",
+    "static/js/main.1223fc9e.js"
+  ]
+}
